@@ -1,11 +1,12 @@
-Открываем Excel 
-структура Листа
+1. Открываем Excel 
+> структура Листа
+```
 |Received time|Sender Name|Subject|Body|
-
+```
 
 > Разработчик (риббон) > Visual Basic
 
-Insert Module
+2. Insert Module
 
 ```
 Sub ExtractMail()
@@ -32,5 +33,5 @@ Sub ExtractMail()
 End Sub
 ```
 
-Set OutFolder = OutNamespace.GetDefaultFolder(olFolderInbox).**Folders("FromSite")** # Указываем папку откуда брать почту. в случае, если берем непосредственно из inbox, не используем детализацию до папки
+3. Set OutFolder = OutNamespace.GetDefaultFolder(olFolderInbox).**Folders("FromSite")** # Указываем папку откуда брать почту. в случае, если берем непосредственно из inbox, не используем детализацию до папки
 
